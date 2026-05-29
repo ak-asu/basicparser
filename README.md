@@ -42,14 +42,6 @@ Y: 1
 - Computes polynomial degree recursively, including nested parenthesized term lists and exponent multiplication.
 - Includes a supplied regression suite covering syntax errors, semantic error codes, execution output, warnings, and degree reporting.
 
-## Use Cases
-
-| Use Case | User | Outcome |
-|---|---|---|
-| Compiler coursework | Student or reviewer | Demonstrates lexing, parsing, semantic analysis, and interpretation in one small codebase. |
-| Language tooling practice | Engineer | Provides a readable example of recursive-descent parsing and syntax-directed checks. |
-| Static analysis exercise | Learner | Shows how line-numbered warnings can be derived while parsing execution statements. |
-
 ## Features
 
 **Parsing and validation**
@@ -188,12 +180,6 @@ Task numbers control which behaviors run:
 | Linked statement and term-list structures | Matches the recursive grammar and supports sequential execution. | Manual allocation keeps the code low-level and requires care if extended. |
 | Global memory table for execution variables | Provides a compact interpreter model for `INPUT`, assignment, and `OUTPUT`. | Shared global state makes repeated interpreter runs in one process harder without reset logic. |
 | Task-driven output | Follows the input contract and lets one program request multiple analyses. | Output behavior is coupled to task ordering and project-specific formatting. |
-
-## Quality
-
-- Supplied fixture suite covers syntax errors, four semantic error categories, execution output, static warnings, and degree reporting.
-- The Bash test runner performs whitespace-insensitive diffs with `diff -Bw`.
-- Parser output is deterministic: task numbers are sorted and deduplicated before final reporting.
 
 ## Repository Layout
 
